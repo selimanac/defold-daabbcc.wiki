@@ -1,3 +1,5 @@
+Groups are seperate Dynamic Trees.
+
 Enums:
 
 daabbcc.UPDATE_INCREMENTAL
