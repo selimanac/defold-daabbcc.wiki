@@ -22,7 +22,7 @@ local group_id = daabbcc.new_group(daabbcc.UPDATE_INCREMENTAL)
 
 ```
 
-#### daabbcc.remove_group(`group_id`)
+### daabbcc.remove_group(`group_id`)
 
 **Parameters**
 
@@ -38,8 +38,9 @@ daabbcc.remove_group(group_id)
 
 ```
 
+---
 
-#### daabbcc.rebuild(`group_id`, `full_build`)
+### daabbcc.rebuild(`group_id`, `full_build`)
 
 **Parameters**
 
@@ -56,7 +57,9 @@ daabbcc.rebuild(group_id, true)
 
 ```
 
-#### daabbcc.rebuild_all(`full_build`)
+---
+
+### daabbcc.rebuild_all(`full_build`)
 
 **Parameters**
 
