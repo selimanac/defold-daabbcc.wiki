@@ -1,4 +1,4 @@
-### [Initialize DAABBCC](https://github.com/selimanac/defold-daabbcc/wiki/Initialize)
+### [Initialize DAABBCC](https://github.com/selimanac/defold-daabbcc/wiki/Initialize-DAABBCC)
 
 - Groups
 - AABBs

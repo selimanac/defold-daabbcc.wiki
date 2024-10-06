@@ -1,5 +1,3 @@
-
-
 All arrays are pre-allocated now like in Defold.   
 Dafault values:
 
@@ -15,7 +13,7 @@ You should initialize once.
 
 If you want more There are two ways
 
- ## -Initialize using `game.project` file
+ ## - Initialize using `game.project` file
 
 Open your `game.project` file, copy/paste below settings and change them accordingly
 
@@ -29,7 +27,7 @@ max_raycast_result_count = 32
 ```
 
 
- ## -Initialize using `daabbcc.init()` function
+ ## - Initialize using `daabbcc.init()` function
 
 
 #### daabbcc.init(`max_group_count`, `max_gameobject_count`, `max_query_count`, `max_raycast_count`, `[update_frequency]`)
