@@ -4,7 +4,7 @@ daabbcc.UPDATE_INCREMENTAL
 daabbcc.UPDATE_FULLREBUILD
 daabbcc.UPDATE_PARTIALREBUILD
 
-#### daabbcc.new_group(`rebuild_type`)
+### daabbcc.new_group(`rebuild_type`)
 
 **Parameters**
 
@@ -21,6 +21,9 @@ daabbcc.UPDATE_PARTIALREBUILD
 local group_id = daabbcc.new_group(daabbcc.UPDATE_INCREMENTAL)
 
 ```
+
+---
+
 
 ### daabbcc.remove_group(`group_id`)
 
