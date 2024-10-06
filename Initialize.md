@@ -32,12 +32,12 @@ max_raycast_result_count = 32
 ## Initialize using daabbcc.init() function
 
 
-### daabbcc.init(`max_group_count`, `max_gameobject_count`, `max_query_count`, `max_raycast_count`, `[update_frequency]`)
+#### daabbcc.init(`max_group_count`, `max_gameobject_count`, `max_query_count`, `max_raycast_count`, `[update_frequency]`)
 
 
-**PARAMETERS**
+**Parameters**
 
-X, Y of the tile possition on array not the screen position.
+
 
 * `max_group_count` (uint8) - Maximum number of Groups
 * `max_gameobject_count` (uint16) - Maximum number of Gameobject `daabbcc.insert_gameobject()`
