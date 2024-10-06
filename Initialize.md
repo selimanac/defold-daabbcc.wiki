@@ -3,7 +3,7 @@
 All arrays are pre-allocated now like in Defold.   
 Dafault values:
 
-```protobuf
+```lua
 max_group_count = 3
 max_gameobject_count = 128
 max_query_result_count = 32
@@ -15,12 +15,12 @@ You should initialize once.
 
 If you want more There are two ways
 
-## Initialize using 'game.project` file
+## Initialize using `game.project file
 
 Open your `game.project` file, copy/paste below settings and change them accordingly
 
 
-```protobuf
+```lua
 [daabbcc]
 max_group_count = 3
 max_gameobject_count = 128
