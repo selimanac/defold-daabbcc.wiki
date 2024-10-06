@@ -15,7 +15,7 @@ You should initialize once.
 
 If you want more There are two ways
 
-## Initialize using `game.project file
+## Initialize using `game.project` file
 
 Open your `game.project` file, copy/paste below settings and change them accordingly
 
