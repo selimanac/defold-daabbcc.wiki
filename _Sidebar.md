@@ -1,6 +1,7 @@
 ### [Initialize DAABBCC](https://github.com/selimanac/defold-daabbcc/wiki/Initialize-DAABBCC)
+### [Groups](https://github.com/selimanac/defold-daabbcc/wiki/Groups)
 
-- Groups
+
 - AABBs
 - Queries
 - Raycast
