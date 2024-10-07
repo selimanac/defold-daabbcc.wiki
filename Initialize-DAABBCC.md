@@ -9,12 +9,13 @@ max_query_result_count = 32
 max_raycast_result_count = 32
 ```
 
+---
+
 There are two ways to initialize DAABBCC
 
- ## 1 - Initialize using `game.project` file
+## 1 - Initialize using `game.project` file
 
-Open your game.project file using a text editor, copy and paste the settings below, and adjust them as needed.
-
+Open your `game.project` file using a text editor, copy and paste the settings below, and adjust them as needed.
 
 ```lua
 [daabbcc]
@@ -24,12 +25,9 @@ max_query_result_count = 32
 max_raycast_result_count = 32
 ```
 
+## 2 - Initialize using `daabbcc.init()` function
 
- ## 2 - Initialize using `daabbcc.init()` function
-
-
-#### daabbcc.init(`max_group_count`, `max_gameobject_count`, `max_query_count`, `max_raycast_count`, `[update_frequency]`)
-
+### daabbcc.init(`max_group_count`, `max_gameobject_count`, `max_query_count`, `max_raycast_count`, `[update_frequency]`)
 
 **Parameters**
 
