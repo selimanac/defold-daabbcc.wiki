@@ -1,7 +1,10 @@
+Mask bits for collision filtering work the same way as [Group and Mask in Defold](https://defold.com/manuals/physics-groups/). They only operate within a single group.
 
-se the powers of two for each category. Each category should be a unique power of two, allowing for clear and non-overlapping bitwise representations.
+Each category should be a **unique power of two**, ensuring clear and non-overlapping bitwise representations.
 
-limit 32 bits
+Although categories are limited to 64 bits, I strongly recommend staying within 32 bits due to potential platform differences.
+
+#### Example
 
 ```lua
 
@@ -17,9 +20,10 @@ limit 32 bits
 		NPC         = 256,
 		ENVIRONMENT = 512, 
 
-		ALL         = bit.bnot(0)
+		ALL         = bit.bnot(0)  
 	}
 
+	-- Mask bits to use with queries
 	local mask_bits = bit.bor(collision_bits.ENEMY, collision_bits.ITEM)
 
 ```
