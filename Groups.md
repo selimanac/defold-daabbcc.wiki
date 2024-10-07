@@ -7,9 +7,9 @@ New empty group for AABBs. Every group is a seperate [Dynamic Tree](https://box2
 
 * `rebuild_type` (enum)[optional]  - Rebuilding the tree only for [Gameobject updates](https://github.com/selimanac/defold-daabbcc/wiki/Utilities#daabbccupdate_frequencyfrequency)
 
-**daabbcc.UPDATE_INCREMENTAL:** No rebuild. 
-**daabbcc.UPDATE_FULLREBUILD:** Full Rebuild. 
-**daabbcc.UPDATE_PARTIALREBUILD:** Partial rebuild. 
+**daabbcc.UPDATE_INCREMENTAL:** No rebuild.   
+**daabbcc.UPDATE_FULLREBUILD:** Full Rebuild.   
+**daabbcc.UPDATE_PARTIALREBUILD:** Partial rebuild.   
 
 **Returns**
 
