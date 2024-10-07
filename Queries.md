@@ -1,4 +1,26 @@
-## Queries
+
+
+### daabbcc.new_group(`rebuild_type`)
+
+**Parameters**
+
+* `rebuild_type` (enum)[optional]  - Maximum number of Groups
+
+**Returns**
+
+* `group_id` (uint8) - New group ID
+
+**Example**
+
+```lua
+
+local group_id = daabbcc.new_group(daabbcc.UPDATE_INCREMENTAL)
+
+```
+
+---
+
+
 
 
 

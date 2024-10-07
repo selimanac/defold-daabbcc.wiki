@@ -50,25 +50,66 @@ local group_id = daabbcc.insert_gameobject(group_id, go_url, width, height, mask
 
 ---
 
+### daabbcc.update_aabb(`group_id`,`aabb_id`,`x`, `y`, `width`,`height`)
+
+**Parameters**
+
+* `group_id` (uint8) - Group ID
+* `aabb_id` (int32)
+* `x` (float) - x
+* `y` (float) - x
+* `width` (uint32) - 
+* `height` (uint32) - 
 
 
----update_aabb
----@param group_id integer
----@param aabb_id integer
----@param x number
----@param y number
----@param width integer
----@param height integer
-function daabbcc.update_aabb(group_id, aabb_id, x, y, width, height) end
+**Example**
 
----update_gameobject_size
----@param group_id integer
----@param aabb_id integer
----@param width integer
----@param height integer
-function daabbcc.update_gameobject_size(group_id, aabb_id, width, height) end
+```lua
 
----remove
----@param group_id integer
----@param aabb_id integer
-function daabbcc.remove(group_id, aabb_id) end
+daabbcc.update_aabb(group_id, aabb_id, x, y, width, height)
+
+```
+
+---
+
+
+### daabbcc.update_gameobject_size(`group_id`, `aabb_id`, `width`, `height`)
+
+**Parameters**
+
+* `group_id` (uint8) - Group ID
+* `aabb_id` (int32)
+* `width` (uint32) - 
+* `height` (uint32) - 
+
+
+**Example**
+
+```lua
+
+daabbcc.update_gameobject_size(group_id, aabb_id, width, height)
+
+```
+
+---
+
+
+### daabbcc.remove(`group_id`, `aabb_id`)
+
+**Parameters**
+
+* `group_id` (uint8) - Group ID
+* `aabb_id` (int32)
+
+
+
+**Example**
+
+```lua
+
+daabbcc.update_gameobject_size(group_id, aabb_id, width, height)
+
+```
+
+---
+
