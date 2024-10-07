@@ -1,5 +1,4 @@
 
-
 ### daabbcc.query_aabb(`group_id`, `x`, `y`, `width`, `height`, `mask_bits`)
 
 **Parameters**

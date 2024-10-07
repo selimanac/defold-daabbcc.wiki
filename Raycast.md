@@ -1,25 +1,54 @@
-## Raycast
+### daabbcc.raycast(`group_id`, `start_x`, `start_y`, `end_x`, `end_y`, `mask_bits`)
+
+**Parameters**
+
+* `group_id` (uint8) - Group ID
+* `start_x` (float) - x
+* `start_y` (float) - x
+* `end_x` (float) - 
+* `end_y` (float) - 
+* `mask_bits` (uint64)[optional] - Default is all
+
+**Returns**
+
+* `result` (table) - Table of possible overlapping AABB IDs.
+* `count` (uint32) - Result count
+
+**Example**
+
+```lua
+
+local result, count =  daabbcc.raycast(group_id, start_x, start_y, end_x, end_y, mask_bits)
+
+```
+
+---
 
 
+### daabbcc.raycast_sort(`group_id`, `start_x`, `start_y`, `end_x`, `end_y`, `mask_bits`)
 
----raycast
----@param group_id integer
----@param start_x number
----@param start_y number
----@param end_x number
----@param end_y number
----@param mask_bits? integer
----@return table result
----@return integer count
-function daabbcc.raycast(group_id, start_x, start_y, end_x, end_y, mask_bits) end
+**Parameters**
 
----raycast_sort
----@param group_id integer
----@param start_x number
----@param start_y number
----@param end_x number
----@param end_y number
----@param mask_bits? integer
----@return table result
----@return integer count
-function daabbcc.raycast_sort(group_id, start_x, start_y, end_x, end_y, mask_bits) end
+* `group_id` (uint8) - Group ID
+* `start_x` (float) - x
+* `start_y` (float) - x
+* `end_x` (float) - 
+* `end_y` (float) - 
+* `mask_bits` (uint64)[optional] - Default is all
+
+
+**Returns**
+
+* `result` (table) - Table of possible overlapping AABB IDs.
+* `count` (uint32) - Result count
+
+**Example**
+
+```lua
+
+local result, count = daabbcc.raycast_sort(group_id, start_x, start_y, end_x, end_y, mask_bits)
+
+```
+
+---
+
