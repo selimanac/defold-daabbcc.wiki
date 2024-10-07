@@ -1,7 +1,7 @@
 
 **See: [Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Mask-Bits)**
 
-### daabbcc.insert_aabb(`group_id`,`x`,`y`,`width`,`height`,`[mask_bits]`)
+### daabbcc.insert_aabb(`group_id`,`x`,`y`,`width`,`height`,`[category_bit]`)
 
 Insert AABB into the group.
 
@@ -12,7 +12,7 @@ Insert AABB into the group.
 * `y` (float) - y position of AABB.
 * `width` (uint32) -  Width of AABB.
 * `height` (uint32) - Height of AABB.
-* `mask_bits` (uint64)[optional] - Mask bits
+* `category_bit` (uint64)[optional] - Single category bit which aabb belongs to. Default is **all**
 
 **Returns**
 
@@ -22,13 +22,19 @@ Insert AABB into the group.
 
 ```lua
 
+-- Example mask
+local collision_bits = {
+	PLAYER      = 1, 
+	ENEMY       = 2, 
+	ITEM        = 4
+}
 local x = 0
 local y = 0
 local width = 50
 local height = 50
 local group_id = aabb.new_group()
 
-local group_id = daabbcc.insert_aabb(group_id, x, y, width, height, mask_bits)
+local group_id = daabbcc.insert_aabb(group_id, x, y, width, height, collision_bits.PLAYER)
 
 -- OR --
 
@@ -36,13 +42,13 @@ self.pos = go.get_position(".")
 self.size = go.get("#sprite", "size")
 self.group_id = aabb.new_group()
 
-self.aabb_id = aabb.insert_aabb(self.group_id, self.pos.x , self.pos.y, self.size.x, self.size.y)
+self.aabb_id = aabb.insert_aabb(self.group_id, self.pos.x , self.pos.y, self.size.x, self.size.y, collision_bits.PLAYER)
 
 ```
 
 ---
 
-### daabbcc.insert_gameobject(`group_id`,`go_url`,`width`,`height`,`[mask_bits]`)
+### daabbcc.insert_gameobject(`group_id`,`go_url`,`width`,`height`,`[category_bit]`)
 
 Insert Gameobject and the associated AABB into a group.
 Most suitable for constantly moving gameobjects. If your gameobject is static then use `daabbcc.insert_aabb() instead.
@@ -53,7 +59,7 @@ Most suitable for constantly moving gameobjects. If your gameobject is static th
 * `go_url` (msg.URL) - URL of Gameobject.
 * `width` (uint32) -  Width of AABB.
 * `height` (uint32) -  Height of AABB.
-* `mask_bits` (uint64)[optional] - Default is all results
+* `category_bit` (uint64)[optional] - Single category bit which aabb belongs to. Default is **all**
 
 **Returns**
 
@@ -63,12 +69,18 @@ Most suitable for constantly moving gameobjects. If your gameobject is static th
 
 ```lua
 
+-- Example mask
+local collision_bits = {
+	PLAYER      = 1, 
+	ENEMY       = 2, 
+	ITEM        = 4,
+}
 local go_url = msg.url("/go")
 local width = 50
 local height = 50
 local group_id = aabb.new_group()
 
-local group_id = daabbcc.insert_gameobject(group_id, go_url, width, height, mask_bits)
+local group_id = daabbcc.insert_gameobject(group_id, go_url, width, height, collision_bits.ENEMY)
 
 ```
 
