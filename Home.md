@@ -1,6 +1,6 @@
 ## Installation
 
-You can use the A* extension in your own project by adding this project as a [Defold library dependency](https://defold.com/manuals/libraries/#setting-up-library-dependencies).  
+You can use the DAABBCC extension in your own project by adding this project as a [Defold library dependency](https://defold.com/manuals/libraries/#setting-up-library-dependencies).  
 Open your `game.project` file, select  `Project ` and add a  `Dependencies ` field:
 
 >https://github.com/selimanac/defold-daabbcc/archive/refs/heads/v2.1.zip <- TODO 3.0
@@ -26,7 +26,7 @@ Breakout: https://github.com/selimanac/DAABBCC-Breakout-Example
 
 ## Discussions & Release Notes
 
-https://github.com/selimanac/defold-daabbcc/discussions/categories/announcements
+https://github.com/selimanac/defold-daabbcc/discussions
 
 ## Documentation
 

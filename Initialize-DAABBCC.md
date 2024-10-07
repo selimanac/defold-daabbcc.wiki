@@ -1,5 +1,6 @@
-All arrays are pre-allocated now like in Defold.   
-Dafault values:
+All arrays are now pre-allocated, similar to how Defold handles them. Arrays will no longer grow dynamically, so it is your responsibility to set them up upfront. Initialization should only be done once.
+
+Default allocations for arrays(and hashtable):
 
 ```lua
 max_group_count = 3
@@ -8,14 +9,11 @@ max_query_result_count = 32
 max_raycast_result_count = 32
 ```
 
+There are two ways to initialize DAABBCC
 
-You should initialize once.
+ ## 1 - Initialize using `game.project` file
 
-If you want more There are two ways
-
- ## - Initialize using `game.project` file
-
-Open your `game.project` file, copy/paste below settings and change them accordingly
+Open your game.project file using a text editor, copy and paste the settings below, and adjust them as needed.
 
 
 ```lua
@@ -27,7 +25,7 @@ max_raycast_result_count = 32
 ```
 
 
- ## - Initialize using `daabbcc.init()` function
+ ## 2 - Initialize using `daabbcc.init()` function
 
 
 #### daabbcc.init(`max_group_count`, `max_gameobject_count`, `max_query_count`, `max_raycast_count`, `[update_frequency]`)
@@ -35,13 +33,11 @@ max_raycast_result_count = 32
 
 **Parameters**
 
-
-
 * `max_group_count` (uint8) - Maximum number of Groups
-* `max_gameobject_count` (uint16) - Maximum number of Gameobject `daabbcc.insert_gameobject()`
+* `max_gameobject_count` (uint16) - Maximum number of Gameobjects to use with [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightmask_bits)
 * `max_query_count` (uint16) - Maximum number of Query result for a single AABB
 * `max_raycast_count` (uint16) - Maximum number of Raycast result for a single raycast
-* `update_frequency` (int32)[optional] - Update Frequencsy for Gameobject update. More info: LINK
+* `update_frequency` (int32)[optional] - Update frequency for Gameobject update. [More info](https://github.com/selimanac/defold-daabbcc/wiki/Utilities#daabbccupdate_frequencyfrequency)
 
 
 **Example**
