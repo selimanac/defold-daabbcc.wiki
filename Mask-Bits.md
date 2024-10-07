@@ -23,7 +23,6 @@ More bitwise operations available on [Defold API docs](https://defold.com/ref/st
 
 		ALL         = bit.bnot(0)  -- -1 for all results
 	}
-
 	-- Mask bits to use with queries
 	local mask_bits = bit.bor(collision_bits.ENEMY, collision_bits.ITEM)
 
