@@ -25,17 +25,18 @@ Query the possible overlaps using raw AABB.
 
 local group_id = aabb.new_group()
 
+-- Example mask
 local collision_bits = {
 	PLAYER      = 1, 
 	ENEMY       = 2, 
 	ITEM        = 4,
 	ALL         = bit.bnot(0)  -- -1 for all results
 }
+local mask_bits = bit.bor(collision_bits.ENEMY, collision_bits.ITEM) -- Example masks
 local x = 0
 local y = 0
 local width = 50
 local height = 50
-local mask_bits = bit.bor(collision_bits.ENEMY, collision_bits.ITEM)
 
 local result, count =  daabbcc.query_aabb(group_id, x, y, width, height, mask_bits)
 
@@ -67,17 +68,19 @@ Query the possible overlaps using AABB ID.
 **Example**
 
 ```lua
+
 local group_id = aabb.new_group()
 
+-- Example mask
 local collision_bits = {
 	PLAYER      = 1, 
 	ENEMY       = 2, 
 	ITEM        = 4,
 	ALL         = bit.bnot(0)  -- -1 for all results
 }
+local mask_bits = bit.bor(collision_bits.ENEMY, collision_bits.ITEM) -- Example masks
 local width = 50
 local height = 50
-local mask_bits = bit.bor(collision_bits.ENEMY, collision_bits.ITEM)
 local go_url = msg.url("/go")
 local aabb_id = aabb.insert_gameobject(group_id, go_url, width, height)
 
@@ -96,7 +99,7 @@ end
 ### daabbcc.query_aabb_sort(`group_id`, `x`, `y`, `width`, `height`, `[mask_bits]`)
 
 Query possible overlaps using a raw AABB.
-Returns a result table with IDs and distances, ordered from closest to farthest.
+Returns a result table with AABB IDs and distances, ordered from closest to farthest.
 
 **Parameters**
 
@@ -116,7 +119,7 @@ Returns a result table with IDs and distances, ordered from closest to farthest.
 
 ```lua
 
-local result, count =  daabbcc.query_aabb_sort(group_id, x, y, width, height, mask_bits)
+local result, count =  daabbcc.query_aabb_sort(group_id, x, y, width, height)
 
 if result then
 	for i = 1, count do
@@ -147,7 +150,7 @@ Returns a result table with IDs and distances, ordered from closest to farthest.
 
 ```lua
 
-local result, count =  daabbcc.query_id_sort(group_id, aabb_id, mask_bits)
+local result, count =  daabbcc.query_id_sort(group_id, aabb_id)
 
 if result then
 	for i = 1, count do
