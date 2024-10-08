@@ -32,10 +32,12 @@ max_raycast_result_count = 32
 **Parameters**
 
 * `max_group_count` (uint8) - Maximum number of Groups
-* `max_gameobject_count` (uint16) - Maximum number of Gameobjects to use with [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightcategory_bit)
+* `max_gameobject_count` (uint16) - The maximum number of gameobjects that can be added using [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightcategory_bit)
 * `max_query_count` (uint16) - Maximum number of [Query](https://github.com/selimanac/defold-daabbcc/wiki/Queries) result for **a single** AABB
-* `max_raycast_count` (uint16) - Maximum number of [Raycast](https://github.com/selimanac/defold-daabbcc/wiki/Raycast) result for a single raycast
+* `max_raycast_count` (uint16) - Maximum number of [Raycast](https://github.com/selimanac/defold-daabbcc/wiki/Raycast) result for a **a single** raycast
 * `update_frequency` (int32)[optional] - Update frequency for Gameobject update. [More info](https://github.com/selimanac/defold-daabbcc/wiki/Utilities#daabbccupdate_frequencyfrequency)
+
+
 
 
 **Example**
