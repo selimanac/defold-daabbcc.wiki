@@ -23,7 +23,7 @@ Pausing the iteration can free up compute power (e.g., when the game is paused).
 
 **Parameters**
 
-* `state` (boolean) - 
+* `state` (boolean) -  Pause or resume
 
 **Example**
 
@@ -46,7 +46,7 @@ This can be very useful if you're running a headless build on a server.
 
 **Parameters**
 
-* `frequency` (int32) - 
+* `frequency` (int32) - Update frequency
 
 
 **Example**
