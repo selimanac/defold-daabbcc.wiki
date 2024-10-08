@@ -1,7 +1,7 @@
 
 **See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)**
 
-For objects that are static or infrequently moving, it is recommended to use `daabbcc.insert_aabb() instead of `daabbcc.insert_gameobject()` to avoid unnecessary calculations.
+For objects that are static or infrequently moving, it is recommended to use `daabbcc.insert_aabb()` instead of `daabbcc.insert_gameobject()` to avoid unnecessary calculations.
 
 ### daabbcc.insert_aabb(`group_id`,`x`,`y`,`width`,`height`,`[category_bit]`)
 
@@ -53,7 +53,7 @@ self.aabb_id = aabb.insert_aabb(self.group_id, self.pos.x , self.pos.y, self.siz
 ### daabbcc.insert_gameobject(`group_id`,`go_url`,`width`,`height`,`[category_bit]`)
 
 Insert Gameobject and the associated AABB into a group.
-Most suitable for constantly moving gameobjects. If your gameobject is static then use `daabbcc.insert_aabb() instead.
+Most suitable for constantly moving gameobjects. If your gameobject is static then use `daabbcc.insert_aabb()` instead.
 
 **Parameters**
 
