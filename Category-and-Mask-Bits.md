@@ -1,13 +1,14 @@
-Category and mask bits for collision filtering function similarly to [Group and Mask in Defold](https://defold.com/manuals/physics-groups/), operating only within a single group.
+Category and mask bits for collision filtering function similarly to [Group and Mask in Defold](https://defold.com/manuals/physics-groups/), operating only within a single [group](https://github.com/selimanac/defold-daabbcc/wiki/Groups).
+
+
+Each category should be a **unique power of two**, ensuring clear and non-overlapping bitwise representations.
+For more information on bitwise operations, refer to the [Defold API docs](https://defold.com/ref/stable/bit/).
 
 While categories are limited to 64 bits, it is strongly recommended to stay within 32 bits due to potential platform differences.
 
-Each category should be a unique power of two, ensuring clear and non-overlapping bitwise representations.
-For more information on bitwise operations, refer to the [Defold API docs](https://defold.com/ref/stable/bit/).
+## Example
 
-### Example
-
-**Collision Bits:**
+### Collision Bits:
 
 You can use tables to define your bits. 
 
@@ -24,7 +25,7 @@ local collision_bits = {
 
 ```
 
-**Category Bit:**
+### Category Bit:
 
 Each AABB can belong to a single category bit. The category bit is optional; if left blank, it will belong to ALL categories.
 
@@ -36,7 +37,7 @@ local group_id = daabbcc.insert_gameobject(group_id, go_url, width, height, coll
 
 ```
 
-**Mask for Queries & Raycast:**
+### Mask for Queries & Raycast:
 
 You can use the `bit.bor()` bitwise operator to combine multiple masks in the query or raycast results. The mask bits are optional; if left blank, it will not mask.
 
