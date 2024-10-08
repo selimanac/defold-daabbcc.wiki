@@ -1,5 +1,5 @@
 
-**See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Mask-Bits)**
+**See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)**
 
 For objects that are static or infrequently moving, it is recommended to use `daabbcc.insert_aabb() instead of `daabbcc.insert_gameobject()` to avoid unnecessary calculations.
 

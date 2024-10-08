@@ -1,5 +1,5 @@
 ### [Initialize DAABBCC](https://github.com/selimanac/defold-daabbcc/wiki/Initialize-DAABBCC)
-### [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Mask-Bits)
+### [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)
 ### [Groups](https://github.com/selimanac/defold-daabbcc/wiki/Groups)
 ### [AABBs](https://github.com/selimanac/defold-daabbcc/wiki/AABBs)
 ### [Queries](https://github.com/selimanac/defold-daabbcc/wiki/Queries)

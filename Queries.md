@@ -1,5 +1,5 @@
 
-**See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Mask-Bits)**
+**See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)**
 
 ### daabbcc.query_aabb(`group_id`, `x`, `y`, `width`, `height`, `[mask_bits]`)
 
