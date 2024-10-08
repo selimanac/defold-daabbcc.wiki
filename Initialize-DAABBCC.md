@@ -1,6 +1,6 @@
 All arrays are now pre-allocated, similar to how Defold handles them. Arrays will no longer grow dynamically, so it is your responsibility to set them up upfront. Initialization should only be done once.
 
-### Default allocations for arrays and hashtable(aka groups):
+### Default allocations for arrays(results) and hashtable(groups):
 
 ```lua
 max_group_count = 3
