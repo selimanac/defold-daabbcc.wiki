@@ -32,4 +32,7 @@ https://github.com/selimanac/defold-daabbcc/discussions
 
 https://github.com/selimanac/defold-daabbcc/wiki 
 
+## Notes
 
+- Performance is heavily dependent on CPU load.
+- 
