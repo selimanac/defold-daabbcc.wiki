@@ -5,11 +5,11 @@ New empty group for AABBs. Every group is a seperate [Dynamic Tree](https://box2
 
 **Parameters**
 
-* `rebuild_type` (enum)[optional]  - Rebuilding the tree only for [Gameobject updates](https://github.com/selimanac/defold-daabbcc/wiki/Utilities#daabbccupdate_frequencyfrequency)
+* `rebuild_type` (enum)[optional] - Rebuilds the tree after each [update](https://github.com/selimanac/defold-daabbcc/wiki/Utilities#daabbccupdate_frequencyfrequency) for moving gameobject positions. The tree will only be rebuilt if there is at least one game object present. 
 
-**daabbcc.UPDATE_INCREMENTAL:** No rebuild.   
+**daabbcc.UPDATE_INCREMENTAL:** No rebuild. Default.    
 **daabbcc.UPDATE_FULLREBUILD:** Full Rebuild.   
-**daabbcc.UPDATE_PARTIALREBUILD:** Partial rebuild.   
+**daabbcc.UPDATE_PARTIALREBUILD:** Partial rebuild. Recommended for lots of moving AABBs   
 
 **Returns**
 
