@@ -1,6 +1,6 @@
 All arrays are now pre-allocated, similar to how Defold handles them. Arrays will no longer grow dynamically, so it is your responsibility to set them up upfront. Initialization should only be done once.
 
-Default allocations for arrays(and hashtable):
+### Default allocations for arrays and hashtable(aka groups):
 
 ```lua
 max_group_count = 3
@@ -32,7 +32,7 @@ max_raycast_result_count = 32
 **Parameters**
 
 * `max_group_count` (uint8) - Maximum number of Groups
-* `max_gameobject_count` (uint16) - Maximum number of Gameobjects to use with [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightmask_bits)
+* `max_gameobject_count` (uint16) - Maximum number of Gameobjects to use with [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightcategory_bit)
 * `max_query_count` (uint16) - Maximum number of [Query](https://github.com/selimanac/defold-daabbcc/wiki/Queries) result for **a single** AABB
 * `max_raycast_count` (uint16) - Maximum number of [Raycast](https://github.com/selimanac/defold-daabbcc/wiki/Raycast) result for a single raycast
 * `update_frequency` (int32)[optional] - Update frequency for Gameobject update. [More info](https://github.com/selimanac/defold-daabbcc/wiki/Utilities#daabbccupdate_frequencyfrequency)
