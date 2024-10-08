@@ -3,7 +3,7 @@
 You can use the DAABBCC extension in your own project by adding this project as a [Defold library dependency](https://defold.com/manuals/libraries/#setting-up-library-dependencies).  
 Open your `game.project` file, select  `Project` and add a  `Dependencies` field:
 
->https://github.com/selimanac/defold-daabbcc/archive/refs/heads/v2.1.zip <- TODO 3.0
+>https://github.com/selimanac/defold-daabbcc/archive/refs/heads/v3.x.zip 
 
 or you can add stable versions from [releases](https://github.com/selimanac/defold-daabbcc/releases).  
 
