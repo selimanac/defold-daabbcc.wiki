@@ -14,7 +14,7 @@ Flappy Bird Clone: https://github.com/selimanac/defold-daabbcc-flappybird-exampl
 Breakout: https://github.com/selimanac/defold-daabbcc-breakout-example
 
 
-## Migrtating from v2.x to v3.x
+## Migrating from v2.x to v3.x
 
 - You may need to initialize a new version if the default values are insufficient. For more information: [Initialize DAABBCC](https://github.com/selimanac/defold-daabbcc/wiki/Initialize-DAABBCC)
 - The module name has been changed from `aabb` to `daabbcc`. You can replace all instances of `aabb.` with `daabbcc.`
