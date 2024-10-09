@@ -22,6 +22,7 @@ Breakout: https://github.com/selimanac/defold-daabbcc-breakout-example
 - Replace all `aabb.clear()` to `daabbcc.reset()`
 - Replace all `aabb.update_gameobject()` to `daabbcc.update_gameobject_size()` 
 - Replace all `aabb.query()` to `daabbcc.query_aabb()`
+- Replace all `aabb.query_sort()` to `daabbcc.query_aabb_sort()`
 - `aabb.remove_gameobject()` is removed. `daabbcc.remove()` is now can be used for aabb and Gameobjects. 
 
 ## Discussions & Release Notes
