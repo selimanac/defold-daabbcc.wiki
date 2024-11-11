@@ -36,7 +36,7 @@ local width = 50
 local height = 50
 local group_id = aabb.new_group()
 
-local group_id = daabbcc.insert_aabb(group_id, x, y, width, height, collision_bits.PLAYER)
+local aabb_id = daabbcc.insert_aabb(group_id, x, y, width, height, collision_bits.PLAYER)
 
 -- OR --
 
@@ -82,7 +82,7 @@ local width = 50
 local height = 50
 local group_id = aabb.new_group()
 
-local group_id = daabbcc.insert_gameobject(group_id, go_url, width, height, collision_bits.ENEMY)
+local aabb_id = daabbcc.insert_gameobject(group_id, go_url, width, height, collision_bits.ENEMY)
 
 ```
 
