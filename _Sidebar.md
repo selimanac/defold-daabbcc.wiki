@@ -1,6 +1,6 @@
 ### [Initialize DAABBCC](https://github.com/selimanac/defold-daabbcc/wiki/Initialize-DAABBCC)
 ### [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)
-### [Result & Manifold](https://github.com/selimanac/defold-daabbcc/wiki/Result-Manifold)
+### [Result Manifold](https://github.com/selimanac/defold-daabbcc/wiki/Result-Manifold)
 ### [Groups](https://github.com/selimanac/defold-daabbcc/wiki/Groups)
 ### [AABBs](https://github.com/selimanac/defold-daabbcc/wiki/AABBs)
 ### [Queries](https://github.com/selimanac/defold-daabbcc/wiki/Queries)
