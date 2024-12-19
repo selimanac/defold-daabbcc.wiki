@@ -6,7 +6,6 @@ All arrays are now pre-allocated, similar to how Defold handles them. Arrays wil
 max_group_count = 3
 max_gameobject_count = 128
 max_query_result_count = 32
-max_raycast_result_count = 32
 ```
 
 ---
@@ -20,7 +19,6 @@ Open your `game.project` file using a text editor, copy and paste the settings b
 max_group_count = 3
 max_gameobject_count = 128
 max_query_result_count = 32
-max_raycast_result_count = 32
 ```
 
 **Parameters**
@@ -28,4 +26,3 @@ max_raycast_result_count = 32
 * `max_group_count` (uint8) - Maximum number of Groups. Default is 3.
 * `max_gameobject_count` (uint16) - The maximum number of gameobjects that can be added using [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightcategory_bit). Default is 128.
 * `max_query_count` (uint16) - Maximum number of [Query](https://github.com/selimanac/defold-daabbcc/wiki/Queries) result for **a single** AABB. Default is 32.
-* `max_raycast_count` (uint16) - Maximum number of [Raycast](https://github.com/selimanac/defold-daabbcc/wiki/Raycast) result for **a single** raycast. Default is 32.

@@ -1,7 +1,7 @@
 
 **See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)**
 
-### daabbcc.raycast(`group_id`, `start_x`, `start_y`, `end_x`, `end_y`, `[mask_bits]`)
+### daabbcc.raycast(`group_id`, `start_x`, `start_y`, `end_x`, `end_y`, `[mask_bits]`, `[get_manifold]`)
 
 Perform ray casts against the group.
 
@@ -12,11 +12,12 @@ Perform ray casts against the group.
 * `start_y` (float) - Ray start position Y.
 * `end_x` (float) -  Ray end position X.
 * `end_y` (float) - Ray end position Y.
-* `mask_bits` (uint64)[optional] - Default is all
+* `mask_bits` (uint64)[optional] - Default is **all**
+* `get_manifold` (boolean)[optional] -  Get collision manifold. Default is **false**
 
 **Returns**
 
-* `result` (table) - Table of possible overlapping AABB IDs.
+* `result` (table) - Table of possible overlapping AABB IDs or manifold.
 * `count` (uint32) - Count of `result` table.
 
 **Example**
@@ -48,7 +49,7 @@ end
 ---
 
 
-### daabbcc.raycast_sort(`group_id`, `start_x`, `start_y`, `end_x`, `end_y`, `[mask_bits]`)
+### daabbcc.raycast_sort(`group_id`, `start_x`, `start_y`, `end_x`, `end_y`, `[mask_bits]`, `[get_manifold]`)
 
 Perform ray casts against the group.
 Returns a result table with AABB IDs and distances, ordered from closest to farthest.
@@ -60,13 +61,14 @@ Returns a result table with AABB IDs and distances, ordered from closest to fart
 * `start_y` (float) - Ray start position Y.
 * `end_x` (float) -  Ray end position X.
 * `end_y` (float) - Ray end position Y.
-* `mask_bits` (uint64)[optional] - Default is all
+* `mask_bits` (uint64)[optional] - Default is **all**
+* `get_manifold` (boolean)[optional] -  Get collision manifold. Default is **false**
 
 
 **Returns**
 
 * `result` (table) - Table of possible overlapping AABBs. The `result` table contains aabb_ids and distances.
-* `count` (uint32) - Count of `result` table.
+* `count` (uint32) - Count of `result` table or manifold.
 
 **Example**
 

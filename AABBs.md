@@ -50,7 +50,7 @@ self.aabb_id = aabb.insert_aabb(self.group_id, self.pos.x , self.pos.y, self.siz
 
 ---
 
-### daabbcc.insert_gameobject(`group_id`,`go_url`,`width`,`height`,`[category_bit]`)
+### daabbcc.insert_gameobject(`group_id`,`go_url`,`width`,`height`,`[category_bit]`,`[get_world_position]`)
 
 Insert Gameobject and the associated AABB into a group.
 Most suitable for constantly moving gameobjects. If your gameobject is static then use `daabbcc.insert_aabb()` instead.
@@ -62,6 +62,7 @@ Most suitable for constantly moving gameobjects. If your gameobject is static th
 * `width` (uint32) -  Width of AABB.
 * `height` (uint32) -  Height of AABB.
 * `category_bit` (uint64)[optional] - Single category bit which aabb belongs to. Default is **all**
+* `get_world_position` (bool)[optional] - Get world position of gameobject. Default is **false**
 
 **Returns**
 
@@ -82,7 +83,7 @@ local width = 50
 local height = 50
 local group_id = aabb.new_group()
 
-local aabb_id = daabbcc.insert_gameobject(group_id, go_url, width, height, collision_bits.ENEMY)
+local aabb_id = daabbcc.insert_gameobject(group_id, go_url, width, height, collision_bits.ENEMY, false)
 
 ```
 
@@ -91,7 +92,7 @@ local aabb_id = daabbcc.insert_gameobject(group_id, go_url, width, height, colli
 ### daabbcc.update_aabb(`group_id`,`aabb_id`,`x`, `y`, `width`,`height`)
 
 Updates the AABB position and size when you change its position or/and size.
-Does not effect Gameobject position, Gameobject AABB positions will be overwritten by internal update.
+Gameobject AABB positions will be overwritten by internal update when it is set.
 
 **Parameters**
 

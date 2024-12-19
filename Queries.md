@@ -1,7 +1,7 @@
 
 **See: [Category & Mask Bits](https://github.com/selimanac/defold-daabbcc/wiki/Category-and-Mask-Bits)**
 
-### daabbcc.query_aabb(`group_id`, `x`, `y`, `width`, `height`, `[mask_bits]`)
+### daabbcc.query_aabb(`group_id`, `x`, `y`, `width`, `height`, `[mask_bits]`, `[get_manifold]`)
 
 Query the possible overlaps using raw AABB. 
 
@@ -12,12 +12,14 @@ Query the possible overlaps using raw AABB.
 * `y` (float) - Y position of AABB.
 * `width` (uint32) -  Width of AABB.
 * `height` (uint32) -  Height of AABB.
-* `mask_bits` (uint64)[optional] - Default is all
+* `mask_bits` (uint64)[optional] - Default is **all**
+* `get_manifold` (boolean)[optional] -  Get collision manifold. Default is **false**
 
 **Returns**
 
-* `result` (table) - Table of possible overlapping AABB IDs.
+* `result` (table) - Table of possible overlapping AABB IDs or manifold.
 * `count` (uint32) - Count of `result` table.
+
 
 **Example**
 
@@ -50,7 +52,7 @@ end
 
 ---
 
-### daabbcc.query_id(`group_id`, `aabb_id`, `[mask_bits]`)
+### daabbcc.query_id(`group_id`, `aabb_id`, `[mask_bits]`, `[get_manifold]`)
 
 Query the possible overlaps using AABB ID.
 
@@ -58,11 +60,12 @@ Query the possible overlaps using AABB ID.
 
 * `group_id` (uint8) - Group ID
 * `aabb_id` (int32) - AABB ID.
-* `mask_bits` (uint64)[optional] - Default is all
+* `mask_bits` (uint64)[optional] - Default is **all**
+* `get_manifold` (boolean)[optional] -  Get collision manifold. Default is **false**
 
 **Returns**
 
-* `result` (table) - Table of possible overlapping AABB IDs.
+* `result` (table) - Table of possible overlapping AABB IDs or manifold.
 * `count` (uint32) - Count of `result` table.
 
 **Example**
@@ -96,7 +99,7 @@ end
 
 ---
 
-### daabbcc.query_aabb_sort(`group_id`, `x`, `y`, `width`, `height`, `[mask_bits]`)
+### daabbcc.query_aabb_sort(`group_id`, `x`, `y`, `width`, `height`, `[mask_bits]`, `[get_manifold]`)
 
 Query possible overlaps using a raw AABB.
 Returns a result table with AABB IDs and distances, ordered from closest to farthest.
@@ -108,11 +111,12 @@ Returns a result table with AABB IDs and distances, ordered from closest to fart
 * `y` (float) - Y position of AABB.
 * `width` (uint32) -  Width of AABB.
 * `height` (uint32) -  Height of AABB.
-* `mask_bits` (uint64)[optional] - Default is all
+* `mask_bits` (uint64)[optional] - Default is **all**
+* `get_manifold` (boolean)[optional] -  Get collision manifold. Default is **false**
 
 **Returns**
 
-* `result` (table) - Table of possible overlapping AABBs. The `result` table contains aabb_ids and distances.
+* `result` (table) - Table of possible overlapping AABBs or manifold. The `result` table contains aabb_ids and distances or manifold.
 * `count` (uint32) - Count of `result` table.
 
 **Example**
@@ -130,7 +134,7 @@ end
 ```
 ---
 
-### daabbcc.query_id_sort(`group_id`, `aabb_id`, `[mask_bits]`)
+### daabbcc.query_id_sort(`group_id`, `aabb_id`, `[mask_bits]`, `[get_manifold]`)
 
 Query the possible overlaps using AABB ID.
 Returns a result table with IDs and distances, ordered from closest to farthest.
@@ -139,11 +143,12 @@ Returns a result table with IDs and distances, ordered from closest to farthest.
 
 * `group_id` (uint8) - Group ID
 * `aabb_id` (int32) - AABB ID.
-* `mask_bits` (uint64)[optional] - Default is all
+* `mask_bits` (uint64)[optional] - Default is **all**
+* `get_manifold` (boolean)[optional] -  Get collision manifold. Default is **false**
 
 **Returns**
 
-* `result` (table) - Table of possible overlapping AABBs. The `result` table contains aabb_ids and distances.
+* `result` (table) -  Table of possible overlapping AABBs or manifold. The `result` table contains aabb_ids and distances or manifold.
 * `count` (uint32) - Count of `result` table.
 
 **Example**
