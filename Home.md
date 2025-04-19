@@ -10,8 +10,8 @@ or you can add stable versions from [releases](https://github.com/selimanac/defo
 
 ## Examples
 
-Flappy Bird Clone: https://github.com/selimanac/defold-daabbcc-flappybird-example  
-Breakout: https://github.com/selimanac/defold-daabbcc-breakout-example
+Flappy Bird Clone: https://github.com/selimanac/defold-daabbcc-flappybird-example    
+Breakout: https://github.com/selimanac/defold-daabbcc-breakout-example  
 Platformer: https://github.com/selimanac/defold-daabbcc-example-platformer  
 
 ## Migrating from v2.x to v3.x
