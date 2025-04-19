@@ -119,7 +119,7 @@ local new_y = 10
 local new_width = 60
 local new_height = 60
 
-daabbcc.update(group_id, aabb_id, new_x, new_y, new_width, new_height)
+daabbcc.update_aabb(group_id, aabb_id, new_x, new_y, new_width, new_height)
 
 ```
 
