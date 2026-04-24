@@ -53,7 +53,9 @@ self.aabb_id = aabb.insert_aabb(self.group_id, self.pos.x , self.pos.y, self.siz
 ### daabbcc.insert_gameobject(`group_id`,`go_url`,`width`,`height`,`[category_bit]`,`[get_world_position]`)
 
 Insert Gameobject and the associated AABB into a group.
-Most suitable for constantly moving gameobjects. If your gameobject is static then use `daabbcc.insert_aabb()` instead.
+Most suitable for constantly moving gameobjects. If your gameobject is static then use `daabbcc.insert_aabb()` instead.  
+
+When using `daabbcc.insert_gameobject()`, you **must** call `daabbcc.remove()` before the game object is deleted, either before `go.delete()` or inside the game object script's `final()` function. Failing to do so leaves a stale reference in the update loop, which can cause a crash on the next frame. Alternatively, you may set the `validate_gameobjects` setting to `true` during initialization.
 
 **Parameters**
 
@@ -158,7 +160,9 @@ daabbcc.update_gameobject_size(group_id, aabb_id, new_width, new_height)
 
 ### daabbcc.remove(`group_id`, `aabb_id`)
 
-Removes the AABB and Gameobject from group.
+Removes the AABB and Gameobject from group.  
+
+When using `daabbcc.insert_gameobject()`, you **must** call `daabbcc.remove()` before the game object is deleted, either before `go.delete()` or inside the game object script's `final()` function. Failing to do so leaves a stale reference in the update loop, which can cause a crash on the next frame. Alternatively, you may set the `validate_gameobjects` setting to `true` during initialization.
 
 **Parameters**
 

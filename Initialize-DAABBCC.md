@@ -6,6 +6,7 @@ All arrays are now pre-allocated, similar to how Defold handles them. Arrays wil
 max_group_count = 3
 max_gameobject_count = 128
 max_query_result_count = 32
+validate_gameobjects = 0
 ```
 
 ---
@@ -19,6 +20,7 @@ Open your `game.project` file using a text editor, copy and paste the settings b
 max_group_count = 3
 max_gameobject_count = 128
 max_query_result_count = 32
+validate_gameobjects = 0
 ```
 
 **Parameters**
@@ -26,3 +28,4 @@ max_query_result_count = 32
 * `max_group_count` (uint8) - Maximum number of Groups. Default is 3.
 * `max_gameobject_count` (uint16) - The maximum number of gameobjects that can be added using [`daabbcc.insert_gameobject()`](https://github.com/selimanac/defold-daabbcc/wiki/AABBs#daabbccinsert_gameobjectgroup_idgo_urlwidthheightcategory_bit). Default is 128.
 * `max_query_count` (uint16) - Maximum number of [Query](https://github.com/selimanac/defold-daabbcc/wiki/Queries) result for **a single** AABB. Default is 32.
+* `validate_gameobjects` (bool-0/1) -  Set to `1`(true) to enable per-frame validity checks on tracked game objects. When enabled, the extension automatically removes and logs an error for any game object that was deleted without calling `daabbcc.remove()`. Has a small per-frame cost proportional to the number of tracked objects.
